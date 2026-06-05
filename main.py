@@ -18,6 +18,7 @@ fzf: FzfPrompt = FzfPrompt()
 flags: str = ' '.join([
     '--preview=\"fd -d 1 -t d -C {r}\"',
     '--bind=\"enter:accept-non-empty\"',
+    '--bind=\"backward-eof:pos(2)+accept\"',
     '+s',
     '+m'
 ])
